@@ -1,169 +1,152 @@
-# Hi there, I'm TAN XIN ROU 👋
+<!-- Replace YOUR_USERNAME, YOUR NAME in hero.svg, and every [bracketed] item. Delete anything that does not apply to you. -->
 
-### Computer Networks  & Security| [Your Specialization] | Lifelong Learner
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Innovative+Digital+Solutions;Exploring+Technology+%26+Innovation;Always+Learning%2C+Always+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Building+Innovative+Digital+Solutions;Exploring+Technology+%26+Innovation;Always+Learning%2C+Always+Growing)" alt="Typing SVG" />
+<img src="./hero.svg" width="100%" alt="Cybersecurity portfolio banner" />
 
-\<p align="center">   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/tanxrou)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<!-- Typing headline: separate lines with ; and use + for spaces -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=620&lines=%3E+initializing+profile...;%3E+role%3A+Your+Role+Here;%3E+focus%3A+cybersecurity;%3E+mission%3A+learn%2C+build%2C+defend" alt="Terminal typing headline" />
 
----
+<p>
+  <a href="#about"><img src="https://img.shields.io/badge/whoami-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF9C" alt="About" /></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/arsenal-0D1117?style=for-the-badge" alt="Skills" /></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/operations-0D1117?style=for-the-badge" alt="Projects" /></a>
+  <a href="#stats"><img src="https://img.shields.io/badge/telemetry-0D1117?style=for-the-badge" alt="Statistics" /></a>
+  <a href="#contact"><img src="https://img.shields.io/badge/contact-00A86B?style=for-the-badge" alt="Contact" /></a>
+</p>
 
-## 👨‍💻 About Me
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00A86B&style=flat-square&label=VISITORS" alt="Profile views" />
 
-Hello! I'm **TAN XIN ROU**, a student passionate about technology, innovation, and solving real-world problems through creative and effective solutions.
+</div>
 
-🎓 **Education:** Bachelor of Computer Science (Computer Networks & Security) with Honours
+<br />
 
-💼 **Professional Background:** [Your Experience / Current Role]
+<a name="about"></a>
 
-🌍 **Location:** Universiti Teknologi Malaysia, Johor Bahru
+<img src="./about.svg" width="100%" alt="01 | IDENTITY" />
 
-🚀 **Currently Working On:** [Your Current Project or Learning Goal]
+```yaml
+name:      "[Your Full Name]"
+role:      "[e.g. Computer Science student]"
+base:      "[University or company]"
+focus:     "[Your security focus]"
+learning:  "[Current topics or tools]"
+open_to:   "[Internships / research / collaboration]"
+```
 
-🌱 **Currently Learning:** [Technologies or Skills]
+I am **[Your Name]**, interested in **[security areas]**. I enjoy **[what you like building or investigating]**, and my goal is to **[your career goal]**.
 
-🎯 **Career Goal:** [Your Professional Objective]
+- 🎓 **Education:** [Degree / programme], [Institution], [year or expected year]
+- 💼 **Experience:** [Role], [Organisation], [dates]
 
-💡 I enjoy exploring new technologies, developing meaningful projects, collaborating with others, and continuously improving my technical capabilities.
+<br />
 
----
+<a name="skills"></a>
 
-## 🛠️ Technical Skills
+<img src="./skills.svg" width="100%" alt="02 | ARSENAL" />
 
-### Programming Languages
+<!--
+Add icons after i= separated by commas, only for what you can use.
+Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
+-->
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,ts,cpp,c,php](https://skillicons.dev/icons?i=python,java,js,ts,cpp,c,php)" />
-\</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,md&theme=dark" alt="Tool icons" />
+</div>
 
-### Web Development
+<br />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nodejs,express,nextjs,tailwind)" />
-\</p>
+| Module | Skills and tools |
+|:--|:--|
+| 🌐 Networking | [e.g. TCP/IP, Wireshark] |
+| 🔍 Security testing | [e.g. Nmap, Burp Suite] |
+| 📡 Monitoring and response | [e.g. SIEM tools, log analysis] |
+| 💻 Programming and scripting | [Your languages] |
+| 🐧 Operating systems | [Your operating systems] |
+| 🔧 Tools and platforms | Git, GitHub, [other tools] |
 
-### Database & Backend
+<br />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase)" />
-\</p>
+<a name="research"></a>
 
-### Tools & Technologies
+<img src="./research.svg" width="100%" alt="03 | THREAT RESEARCH" />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,linux,figma,postman](https://skillicons.dev/icons?i=git,github,vscode,docker,linux,figma,postman)" />
-\</p>
+| 🔐 [Interest 1] | 🌐 [Interest 2] | 🧠 [Interest 3] |
+|:--:|:--:|:--:|
+| [e.g. Application security] | [e.g. Network defence] | [e.g. AI for threat detection] |
 
-> Customize these icons to include only technologies you genuinely know or use.
+<br />
 
----
+<a name="projects"></a>
 
-## 🔬 Research Interests
+<img src="./projects.svg" width="100%" alt="04 | OPERATIONS" />
 
-My areas of interest include:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📁 [Project One]</h3>
+      <p><b>Problem:</b> [What risk or need it addresses]</p>
+      <p><b>My work:</b> [What you built or analysed]</p>
+      <p><b>Stack:</b> [Technologies]</p>
+      <!-- Replace with your project repository link -->
+      <a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/View_Code-00A86B?style=flat-square&logo=github&logoColor=white" alt="View code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📁 [Projectg Two]</h3>
+      <p><b>Problem:</b> [What risk or need it addresses]</p>
+      <p><b>My work:</b> [What you built or analysed]</p>
+      <p><b>Stack:</b> [Technologies]</p>
+      <a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/View_Code-00A86B?style=flat-square&logo=github&logoColor=white" alt="View code" /></a>
+    </td>
+  </tr>
+</table>
 
-- [Research Interest 1]
-- [Research Interest 2]
-- [Research Interest 3]
-- [Research Interest 4]
-- Emerging technologies and innovation
-- Practical applications of technology to real-world challenges
+<br />
 
----
+<a name="stats"></a>
 
-## 🚀 Featured Projects
+<img src="./stats.svg" width="100%" alt="05 | TELEMETRY" />
 
-Here are some projects that showcase my technical skills and development journey.
+<div align="center">
 
-### 1. [PROJECT NAME]
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" width="98%" alt="Contribution overview" />
 
-**Description:** [Briefly explain the project's purpose, functionality, and problem it solves.]
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=github_dark" width="49%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=github_dark" width="49%" alt="Programming languages" />
 
-**Technologies:** [Technology 1] · [Technology 2] · [Technology 3]
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&background=0D1117&border=00A86B&stroke=00A86B&ring=00FF9C&fire=00FF9C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00FF9C&dates=8B949E" alt="Contribution streak" />
 
+</div>
 
+<br />
 
-### 2. [PROJECT NAME]
+<a name="achievements"></a>
 
-**Description:** [Explain what you developed and its key features.]
+<img src="./achievements.svg" width="100%" alt="06 | CLEARANCE" />
 
-**Technologies:** [Technology 1] · [Technology 2] · [Technology 3]
+| Status | Record | Issuer | Year |
+|:--:|:--|:--|:--:|
+| 🚩 | [CTF or competition result] | [Organiser] | [Year] |
+| 📜 | [Certification or course] | [Issuer] | [Year] |
+| ⭐ | [Other highlight] | [Organisation] | [Year] |
 
+<br />
 
+<a name="contact"></a>
 
-### 3. [PROJECT NAME]
+<img src="./contact.svg" width="100%" alt="07 | SECURE CHANNEL" />
 
-**Description:** [Describe the project, your contribution, and its outcome.]
+<!-- Replace your.email@example.com and the your-username parts -->
 
-**Technologies:** [Technology 1] · [Technology 2] · [Technology 3]
+<div align="center">
 
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-00A86B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/your-username"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://your-portfolio-link.example.com"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FF9C" alt="Portfolio" /></a>
 
+<br /><br />
 
----
+`> connection secured. thanks for visiting.`
 
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME\&theme=tokyonight)" alt="GitHub Contribution Summary" />
-\</p>
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥇 [Achievement / Award 1]
-- 📜 [Certification 1]
-- 🎓 [Academic Achievement]
-- 🚀 [Competition / Hackathon / Recognition]
-
-*More achievements will be added as I continue growing professionally.*
-
----
-
-## 📫 Connect With Me
-
-I'm always interested in connecting with developers, researchers, technology enthusiasts, and potential collaborators.
-
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_PORTFOLIO_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
-📧 **Email:** tanxinrou07@gmail.com
-
-🌐 **Portfolio:** YOUR_PORTFOLIO_URL
-
-💼 **LinkedIn:** YOUR_LINKEDIN_URL
-
----
-
-\<p align="center">
-&#x20; \<i>"Turning ideas into reality through technology, creativity, and continuous learning."\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0D9488&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:0D9488\&height=120\&section=footer)" width="100%" />
-\</p>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-\</p>
+</div>
