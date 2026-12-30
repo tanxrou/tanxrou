@@ -29,15 +29,16 @@
 name:      "Tan Xin Rou"
 role:      "Computer Networks & Security Student"
 base:      "Universiti Teknologi Malaysia, Johor Bahru"
-focus:     "[Your security focus]"
-learning:  "[Current topics or tools]"
-open_to:   "[Internships / research / collaboration]"
+focus:     "Network security fundamentals, defensive thinking and low-level thinking"
+learning:  "C++, problem-solving, HTML/CSS/JS"
+open_to:   "Entry-level roles, student collaborations, future internships"
 ```
+```
+I am Tan Xin Rou, interested in **network security and systems reliability. I enjoy understanding how things work under the hood and building clean, structured code, and my goal is to becoming a cybersecurity engineer focused on network defense and resilient systems.
 
-I am **Tan Xin Rou**, interested in **[security areas]**. I enjoy **[what you like building or investigating]**, and my goal is to **[your career goal]**.
-
-- 🎓 **Education:** Bachelor of Computer Science (Computer Networks & Security) with Honours, UTM JB, 2026
-- 💼 **Experience:** [Role], [Organisation], [dates]
+- 🎓 Education: Bachelor of Computer Science (Computer Networks & Security) with Honours, UTM JB, 2026
+- 💼 Experience: [role], [organization], [dates]
+```
 
 <br />
 
@@ -58,12 +59,12 @@ Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
 
 | Module | Skills and tools |
 |:--|:--|
-| 🌐 Networking | [e.g. TCP/IP, Wireshark] |
-| 🔍 Security testing | [e.g. Nmap, Burp Suite] |
-| 📡 Monitoring and response | [e.g. SIEM tools, log analysis] |
-| 💻 Programming and scripting | [Your languages] |
-| 🐧 Operating systems | [Your operating systems] |
-| 🔧 Tools and platforms | Git, GitHub, [other tools] |
+| 🌐 Networking | Networking fundamentals |
+| 🔍 Security testing | Exploring fundamentals |
+| 📡 Monitoring and response | Currently building fundamentals |
+| 💻 Programming and scripting | C++, Java, HTML, CSS, PHP, JavaScript |
+| 🐧 Operating systems | Windows |
+| 🔧 Tools and platforms | Git, GitHub, Dev C++, VS Code |
 
 <br />
 
