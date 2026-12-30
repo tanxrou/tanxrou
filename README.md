@@ -10,6 +10,7 @@
 <p>
   <a href="#about"><img src="https://img.shields.io/badge/whoami-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF9C" alt="About" /></a>
   <a href="#skills"><img src="https://img.shields.io/badge/arsenal-0D1117?style=for-the-badge" alt="Skills" /></a>
+  <a href="#research"><img src="https://img.shields.io/badge/research-0D1117?style=for-the-badge" alt="Research" /></a>
   <a href="#projects"><img src="https://img.shields.io/badge/operations-0D1117?style=for-the-badge" alt="Projects" /></a>
   <a href="#stats"><img src="https://img.shields.io/badge/telemetry-0D1117?style=for-the-badge" alt="Statistics" /></a>
   <a href="#contact"><img src="https://img.shields.io/badge/contact-00A86B?style=for-the-badge" alt="Contact" /></a>
