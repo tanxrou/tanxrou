@@ -34,7 +34,7 @@ learning:  "C++, problem-solving, HTML/CSS/JS"
 open_to:   "Entry-level roles, student collaborations, future internships"
 ```
 ```
-I am Tan Xin Rou, interested in **network security and systems reliability. I enjoy understanding how things work under the hood and building clean, structured code, and my goal is to becoming a cybersecurity engineer focused on network defense and resilient systems.
+I am Tan Xin Rou, interested in network security and systems reliability. I enjoy understanding how things work under the hood and building clean, structured code, and my goal is to becoming a cybersecurity engineer focused on network defense and resilient systems.
 
 - 🎓 Education: Bachelor of Computer Science (Computer Networks & Security) with Honours, UTM JB, 2026
 - 💼 Experience: [role], [organization], [dates]
