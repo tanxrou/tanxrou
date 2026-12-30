@@ -26,17 +26,17 @@
 <img src="./about.svg" width="100%" alt="01 | IDENTITY" />
 
 ```yaml
-name:      "[Your Full Name]"
-role:      "[e.g. Computer Science student]"
-base:      "[University or company]"
+name:      "Tan Xin Rou"
+role:      "Computer Networks & Security Student"
+base:      "Universiti Teknologi Malaysia, Johor Bahru"
 focus:     "[Your security focus]"
 learning:  "[Current topics or tools]"
 open_to:   "[Internships / research / collaboration]"
 ```
 
-I am **[Your Name]**, interested in **[security areas]**. I enjoy **[what you like building or investigating]**, and my goal is to **[your career goal]**.
+I am **Tan Xin Rou**, interested in **[security areas]**. I enjoy **[what you like building or investigating]**, and my goal is to **[your career goal]**.
 
-- 🎓 **Education:** [Degree / programme], [Institution], [year or expected year]
+- 🎓 **Education:** Bachelor of Computer Science (Computer Networks & Security) with Honours, UTM JB, 2026
 - 💼 **Experience:** [Role], [Organisation], [dates]
 
 <br />
@@ -96,7 +96,7 @@ Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
       <p><b>Problem:</b> [What risk or need it addresses]</p>
       <p><b>My work:</b> [What you built or analysed]</p>
       <p><b>Stack:</b> [Technologies]</p>
-      <a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/View_Code-00A86B?style=flat-square&logo=github&logoColor=white" alt="View code" /></a>
+      <a href="https://github.com/tanxrou?tab=repositories"><img src="https://img.shields.io/badge/View_Code-00A86B?style=flat-square&logo=github&logoColor=white" alt="View code" /></a>
     </td>
   </tr>
 </table>
@@ -109,12 +109,12 @@ Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" width="98%" alt="Contribution overview" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tanxrou&theme=github_dark" width="98%" alt="Contribution overview" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=github_dark" width="49%" alt="GitHub statistics" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=github_dark" width="49%" alt="Programming languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tanxrou&theme=github_dark" width="49%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tanxrou&theme=github_dark" width="49%" alt="Programming languages" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&background=0D1117&border=00A86B&stroke=00A86B&ring=00FF9C&fire=00FF9C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00FF9C&dates=8B949E" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=tanxrou&background=0D1117&border=00A86B&stroke=00A86B&ring=00FF9C&fire=00FF9C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00FF9C&dates=8B949E" alt="Contribution streak" />
 
 </div>
 
@@ -140,9 +140,9 @@ Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
 
 <div align="center">
 
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-00A86B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/your-username"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:tanxinrou07@gmail.com"><img src="https://img.shields.io/badge/Email-00A86B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/tan-xin-rou"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://github.com/tanxrou"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://your-portfolio-link.example.com"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FF9C" alt="Portfolio" /></a>
 
 <br /><br />
