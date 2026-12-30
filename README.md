@@ -15,7 +15,7 @@
   <a href="#contact"><img src="https://img.shields.io/badge/contact-00A86B?style=for-the-badge" alt="Contact" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00A86B&style=flat-square&label=VISITORS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=tanxrou&color=00A86B&style=flat-square&label=VISITORS" alt="Profile views" />
 
 </div>
 
