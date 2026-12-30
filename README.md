@@ -5,7 +5,7 @@
 <img src="./hero.svg" width="100%" alt="Cybersecurity portfolio banner" />
 
 <!-- Typing headline: separate lines with ; and use + for spaces -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=620&lines=%3E+initializing+profile...;%3E+role%3A+Your+Role+Here;%3E+focus%3A+cybersecurity;%3E+mission%3A+learn%2C+build%2C+defend" alt="Terminal typing headline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=620&lines=%3E+initializing+profile...;%3E+role%3A+computer+networks+and+security+student;%3E+focus%3A+cybersecurity;%3E+mission%3A+learn%2C+build%2C+defend" alt="Terminal typing headline" />
 
 <p>
   <a href="#about"><img src="https://img.shields.io/badge/whoami-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF9C" alt="About" /></a>
