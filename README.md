@@ -13,7 +13,7 @@
   <a href="#research"><img src="https://img.shields.io/badge/threat%20lab-0D1117?style=for-the-badge" alt="Research" /></a>
   <a href="#projects"><img src="https://img.shields.io/badge/operations-0D1117?style=for-the-badge" alt="Projects" /></a>
   <a href="#stats"><img src="https://img.shields.io/badge/telemetry-0D1117?style=for-the-badge" alt="Statistics" /></a>
-  <a href="#contact"><img src="https://img.shields.io/badge/contact-00A86B?style=for-the-badge" alt="Contact" /></a>
+  <a href="#contact"><img src="https://img.shields.io/badge/contact-0D1117?style=for-the-badge" alt="Contact" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=tanxrou&color=00A86B&style=flat-square&label=VISITORS" alt="Profile views" />
@@ -142,10 +142,10 @@ Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
 
 <div align="center">
 
-<a href="mailto:tanxinrou07@gmail.com"><img src="https://img.shields.io/badge/Email-00A86B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/tan-xin-rou"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:tanxinrou07@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/tan-xin-rou"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/tanxrou"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://your-portfolio-link.example.com"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FF9C" alt="Portfolio" /></a>
+<a href="https://your-portfolio-link.example.com"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
 <br /><br />
 
