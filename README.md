@@ -1,10 +1,7 @@
-<!-- Replace YOUR_USERNAME, YOUR NAME in hero.svg, and every [bracketed] item. Delete anything that does not apply to you. -->
-
 <div align="center">
 
 <img src="./hero.svg" width="100%" alt="Cybersecurity portfolio banner" />
 
-<!-- Typing headline: separate lines with ; and use + for spaces -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=620&lines=%3E+initializing+profile...;%3E+role%3A+computer+networks+and+security+student;%3E+focus%3A+cybersecurity;%3E+mission%3A+learn%2C+build%2C+defend" alt="Terminal typing headline" />
 
 <p>
@@ -142,7 +139,7 @@ Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
 
 <div align="center">
 
-<a href="mailto:tanxinrou07@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto: .tanxinrou07@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/tan-xin-rou"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/tanxrou"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://your-portfolio-link.example.com"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
