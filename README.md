@@ -50,7 +50,7 @@ Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
 -->
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,md&theme=dark" alt="Tool icons" />
+  <img src="https://skillicons.dev/icons?i=github,html,vscode,java,php,cpp,js,windows&theme=dark" alt="Tool icons" />
 </div>
 
 <br />
@@ -62,7 +62,7 @@ Examples: linux,kali,bash,py,powershell,c,cpp,js,mysql,docker,aws
 | 📡 Monitoring and response | Currently building fundamentals |
 | 💻 Programming and scripting | C++, Java, HTML, CSS, PHP, JavaScript |
 | 🐧 Operating systems | Windows |
-| 🔧 Tools and platforms | Git, GitHub, Dev C++, VS Code |
+| 🔧 Tools and platforms | GitHub, Dev C++, VS Code |
 
 <br />
 
